@@ -26,7 +26,7 @@ public:
         Two = 2
     };
 
-    Value get_value() const;
+    int get_value() const;
     Suit get_suit() const;
     Card(Suit suit, Value value) : suit(suit), value(value) {};
 
