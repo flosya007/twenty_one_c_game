@@ -5,6 +5,8 @@
 // }
 
 int Card::get_value() const {
+    if (value >= Jack && value <= King) return 10;
+    if (value == Ace) return 11;
     return static_cast<int>(value);
 }
 
