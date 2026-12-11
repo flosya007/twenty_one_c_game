@@ -1,38 +1,41 @@
 #ifndef CARD_H
 #define CARD_H
+#include <string>
 
 class Card
 {   
 public:
     enum Suit {
-        Spades,
+        Spades = 0,
         Hearts,
         Diamonds,
         Clubs
     };
     enum Value {
-        Ace = 11,
-        King = 10,
-        Queen = 10,
-        Jack = 10,
-        Ten = 10,
-        Nine = 9,
-        Eight = 8,
-        Seven = 7,
-        Six = 6,
-        Five = 5,
-        Four = 4,
-        Three = 3,
-        Two = 2
+        Two = 2,
+        Three,
+        Four,
+        Five,
+        Six,
+        Seven,
+        Eight,
+        Nine,
+        Ten,
+        Jack,
+        Queen,
+        King,
+        Ace
     };
 
     int get_value() const;
     Suit get_suit() const;
+
+    // будет возвращать имя в формате "Ace of Spades"
+    std::string get_name() const;
     Card(Suit suit, Value value) : suit(suit), value(value) {};
 
 private:
     Suit suit;
     Value value;
 };
-
 #endif // CARD_H
