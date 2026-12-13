@@ -9,7 +9,7 @@ class Deck
 public:
     void shuffle();
     // будет класть карту в руку (отдельный класс)
-    void deal_card(Hand hand);
+    void deal_card(Hand& hand);
     Deck();
 
 private:

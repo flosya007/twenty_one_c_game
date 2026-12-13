@@ -2,6 +2,7 @@
 #include <hand.h>
 #include <random>
 #include <algorithm>
+#include <iostream>
 
 Deck::Deck() {
     // заполняем колоду картами
@@ -21,12 +22,12 @@ Deck::Deck() {
 }
 
 // берет карту сверху и удаляет её из колоды
-void Deck::deal_card(Hand hand) {
+void Deck::deal_card(Hand& hand) {
     if (!cards.empty()) {
         Card res = cards.back();
         cards.pop_back();
         hand.add(res);
     } else {
-
+        std::cout << "Колода пуста" << std::endl;
     }
 }
