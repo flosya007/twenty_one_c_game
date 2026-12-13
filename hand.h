@@ -9,7 +9,6 @@ public:
     int get_points();
     void add(Card card);
 
-
     Hand();
 
 private:

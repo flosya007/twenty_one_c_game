@@ -22,11 +22,11 @@ Deck::Deck() {
 }
 
 // берет карту сверху и удаляет её из колоды
-void Deck::deal_card(Hand& hand) {
+void Deck::deal_card(Participant& participant) {
     if (!cards.empty()) {
         Card res = cards.back();
         cards.pop_back();
-        hand.add(res);
+        participant.give_card(res);
         std::cout << "Given:" << ' ' << res.get_name() << std::endl;
     } else {
         std::cout << "Колода пуста" << std::endl;

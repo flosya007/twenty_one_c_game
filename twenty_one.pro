@@ -10,7 +10,8 @@ SOURCES += \
         card.cpp \
         deck.cpp \
         hand.cpp \
-        main.cpp
+        main.cpp \
+        participant.cpp
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
@@ -20,4 +21,5 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 HEADERS += \
     card.h \
     deck.h \
-    hand.h
+    hand.h \
+    participant.h

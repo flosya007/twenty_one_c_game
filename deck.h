@@ -2,14 +2,15 @@
 #define DECK_H
 #include <card.h>
 #include <vector>
-#include <hand.h>
+#include <participant.h>
+
 
 class Deck
 {
 public:
     void shuffle();
-    // будет класть карту в руку (отдельный класс)
-    void deal_card(Hand& hand);
+    // будет класть карту в руку участнику (отдельный класс)
+    void deal_card(Participant& participant);
     Deck();
 
 private:
