@@ -27,6 +27,7 @@ void Deck::deal_card(Hand& hand) {
         Card res = cards.back();
         cards.pop_back();
         hand.add(res);
+        std::cout << "Given:" << ' ' << res.get_name() << std::endl;
     } else {
         std::cout << "Колода пуста" << std::endl;
     }

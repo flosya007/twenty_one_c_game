@@ -11,7 +11,7 @@ void Hand::add(Card card) {
 int Hand::get_points() {
     int points = 0;
     for (std::vector<Card>::iterator it = cards.begin(); it != cards.end(); it++) {
-        if (it->get_value() == Card::Value::Ace) {
+        if (it->get_rank() == Card::Value::Ace) {
             if (points + 11 > 21) {
                 points += 1;
                 continue;

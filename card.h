@@ -29,7 +29,7 @@ public:
 
     int get_value() const;
     Suit get_suit() const;
-
+    Value get_rank() const;
     // будет возвращать имя в формате "Ace of Spades"
     std::string get_name() const;
     Card(Suit suit, Value value) : suit(suit), value(value) {};

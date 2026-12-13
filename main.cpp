@@ -13,7 +13,7 @@ int main() {
     std::cout << card.get_value() << std::endl;
 
     Deck deck = Deck();
-    std::cout << "карту из колоды в руку" << std::endl;
+    std::cout << "карты из колоды в руку" << std::endl;
     Hand hand = Hand();
     Hand& hand_ref = hand;
     deck.deal_card(hand_ref);

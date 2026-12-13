@@ -1,13 +1,13 @@
 #include "card.h"
 
-// Card::Card(Suit suit, Value value) {
-
-// }
-
 int Card::get_value() const {
     if (value >= Jack && value <= King) return 10;
     if (value == Ace) return 11;
     return static_cast<int>(value);
+}
+
+Card::Value Card::get_rank() const {
+    return value;
 }
 
 Card::Suit Card::get_suit() const {
