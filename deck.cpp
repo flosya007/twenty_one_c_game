@@ -1,4 +1,5 @@
-#include "deck.h"
+#include <deck.h>
+#include <hand.h>
 #include <random>
 #include <algorithm>
 
@@ -19,9 +20,13 @@ Deck::Deck() {
     std::shuffle(cards.begin(), cards.end(), gen);
 }
 
-// берет карту сверху и удаляет её
-Card Deck::get_card() {
-    Card res = cards.back();
-    cards.pop_back();
-    return res;
+// берет карту сверху и удаляет её из колоды
+void Deck::deal_card(Hand hand) {
+    if (!cards.empty()) {
+        Card res = cards.back();
+        cards.pop_back();
+        hand.add(res);
+    } else {
+
+    }
 }
