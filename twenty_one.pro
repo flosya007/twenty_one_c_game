@@ -9,6 +9,7 @@ CONFIG += c++17 cmdline
 SOURCES += \
         card.cpp \
         deck.cpp \
+        hand.cpp \
         main.cpp
 
 # Default rules for deployment.
@@ -18,4 +19,5 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 
 HEADERS += \
     card.h \
-    deck.h
+    deck.h \
+    hand.h

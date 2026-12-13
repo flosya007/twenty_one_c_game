@@ -6,8 +6,9 @@
 class Deck
 {
 public:
-    void randomise();
-    Card get_card() const;
+    void shuffle();
+    // будет класть карту в руку (отдельный класс)
+    void hand_card(Hand hand);
     Deck();
 
 private:
