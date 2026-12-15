@@ -5,14 +5,14 @@
 class Participant
 {
 public:
-    Hand get_hand() const;
+    int get_points();
     void give_card(Card card);
     void split_hand();
 
     Participant();
 private:
     Hand hand;
-    Hand hand_splitted;
+    Hand hand_splitted; //TODO
 };
 
 #endif // PARTICIPANT_H

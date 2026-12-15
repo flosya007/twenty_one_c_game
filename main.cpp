@@ -19,5 +19,5 @@ int main() {
     deck.deal_card(player_ref);
     deck.deal_card(player_ref);
     deck.deal_card(player_ref);
-    std::cout << player.get_hand().get_points() << std::endl;
+    std::cout << player.get_points() << std::endl;
 }
