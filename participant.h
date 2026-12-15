@@ -7,7 +7,6 @@ class Participant
 public:
     Hand get_hand() const;
     void give_card(Card card);
-
     void split_hand();
 
     Participant();

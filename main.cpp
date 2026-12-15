@@ -1,6 +1,6 @@
 #include <iostream>
 #include <deck.h>
-#include "hand.h"
+#include "participant.h"
 
 int main() {
     Card::Value card_value = Card::Value::Ace;
@@ -14,10 +14,10 @@ int main() {
 
     Deck deck = Deck();
     std::cout << "карты из колоды в руку" << std::endl;
-    Hand hand = Hand();
-    Hand& hand_ref = hand;
-    deck.deal_card(hand_ref);
-    deck.deal_card(hand_ref);
-    deck.deal_card(hand_ref);
-    std::cout << hand.get_points() << std::endl;
+    Participant player;
+    Participant& player_ref = player;
+    deck.deal_card(player_ref);
+    deck.deal_card(player_ref);
+    deck.deal_card(player_ref);
+    std::cout << player.get_hand().get_points() << std::endl;
 }
